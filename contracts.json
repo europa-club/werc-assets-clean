@@ -1,0 +1,22 @@
+{
+  "name": "Euro Finance (WERC)",
+  "symbol": "WERC",
+  "networks": {
+    "BNB Smart Chain": {
+      "contract": "0x1abFa06E7EbE1c647604781EA0495d132714c6E6",
+      "type": "BEP20"
+    },
+    "Ethereum": {
+      "contract": "0x17d805a3f817e0e4E4d46c59d7c155bD907D8333",
+      "type": "ERC20"
+    },
+    "Arbitrum": {
+      "contract": "0x17d805a3f817e0e4E4d46c59d7c155bD907D8333",
+      "type": "ERC20"
+    },
+    "TRON": {
+      "contract": "TFgKrD5o3vi9EkxkNTNvPFapBqm6KYxHVN",
+      "type": "TRC20"
+    }
+  }
+}
