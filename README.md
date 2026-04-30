@@ -1,98 +1,105 @@
 # werc-assets-clean
 Official structured metadata and verification repository for Euro Finance (WERC)
-**Subject: Formal Review Request – Euro Finance (WERC) | Incorrect Risk Classification & Listing Synchronization**
+# Euro Finance (WERC)
 
-Dear Trust Wallet Review Team,
+## Overview
 
-We are submitting this request for a formal reassessment of the asset **Euro Finance (WERC)** following the resolution of previously identified risk flags.
+Euro Finance (WERC) is a multi-chain decentralized digital asset designed for transparent on-chain activity, market-driven valuation, and cross-network liquidity.
 
----
-
-## Executive Summary
-
-Euro Finance (WERC) is an actively maintained, multi-chain decentralized asset with established on-chain activity, growing user adoption, and verifiable infrastructure across multiple networks.
-
-As of today:
-
-* Over **73,000 holders**
-* Active trading across **BNB Chain, Ethereum, Arbitrum, and TRON**
-* Fully verified smart contracts
-* No malicious or restrictive contract logic
-* Independent audit and public documentation available
+WERC operates independently and is not affiliated with any centralized issuer or fiat-backed system.
 
 ---
 
-## Resolution of Previous Risk Flags
+## Key Characteristics
 
-We would like to emphasize that the previously assigned risk classification (honeypot / malicious indicator) has already been **reviewed and removed at the security analysis level**.
-
-This confirms:
-
-* No trading restrictions
-* No blacklist mechanisms
-* No hidden or malicious functions
-* Full transferability and market interaction
-
-The prior flag has been acknowledged as a **false positive**.
+* Independent DeFi asset
+* Multi-chain deployment (BNB, Ethereum, Arbitrum, TRON)
+* No mint / no blacklist / no hidden logic
+* Fully transferable across all supported networks
+* Market-driven price discovery
 
 ---
 
-## Current Discrepancy
+## Important Clarification
 
-Despite the resolution above, Trust Wallet continues to display outdated or incorrect classification signals.
+* NOT affiliated with Circle
+* NOT EURC
+* NOT a stablecoin
+* NOT pegged to EUR or any fiat currency
 
-This creates a material inconsistency between:
-
-* On-chain verified data
-* External security assessments
-* Trust Wallet asset labeling
-
----
-
-## Impact
-
-The delay in updating the asset status has resulted in:
-
-* Erosion of user confidence
-* Decrease in trading activity
-* Measurable financial and reputational impact on the project
-* Misleading signals for new users interacting with the asset
+The “Euro” reference is strictly branding.
 
 ---
 
-## Request for Action
+## Network Architecture
 
-We respectfully request:
+### Primary Network: Arbitrum
 
-1. Immediate synchronization of the asset’s risk classification with current verified data
-2. Priority review of the updated submission and supporting documentation
-3. Confirmation that WERC is reflected accurately across all supported networks
+Used for:
 
----
-
-## Verification Repository
-
-To facilitate transparent review, we have prepared a structured verification repository:
-
-https://github.com/europa-club/werc-assets-clean
-
-This includes:
-
-* Multi-chain contract registry (contracts.json)
-* Audit documentation
-* Whitepaper
-* Official project links
-* Consolidated verification data
+* Liquidity concentration
+* Price discovery
+* Core trading activity
 
 ---
 
-## Closing Statement
+### Supported Networks
 
-Euro Finance (WERC) is a long-term infrastructure project with a real user base, transparent architecture, and ongoing development.
+| Network   | Contract Address                           |
+| --------- | ------------------------------------------ |
+| Arbitrum  | 0x17d805a3f817e0e4E4d46c59d7c155bD907D8333 |
+| Ethereum  | 0x17d805a3f817e0e4E4d46c59d7c155bD907D8333 |
+| BNB Chain | 0x1abFa06E7EbE1c647604781EA0495d132714c6E6 |
+| TRON      | TFgKrD5o3vi9EkxkNTNvPFapBqm6KYxHVN         |
 
-We are committed to full compliance, transparency, and ecosystem integrity.
+---
 
-We kindly request a professional and timely review to ensure accurate representation of the asset within Trust Wallet.
+## Supply Model
 
-Sincerely,
-Euro Finance (WERC) Team
+* Total aggregated supply: **265,000,000,000 WERC**
+* Multi-chain representation (non-inflationary)
+* No hidden mint functions
+
+---
+
+## Security & Verification
+
+* Smart contracts verified on all networks
+* No honeypot behavior
+* No transfer restrictions
+* Independent audit available
+
+---
+
+## Repository Structure
+
+This repository serves as a verification layer for:
+
+* Contract registry
+* Documentation
+* Audit references
+* Official links
+
+---
+
+## Official Links
+
+Website: https://werc.finance
+CoinMarketCap: https://coinmarketcap.com/currencies/euro-finance/
+Telegram: https://t.me/eurofindefi
+GitHub: https://github.com/europa-club
+
+---
+
+## Project Status
+
+* Active development
+* 70,000+ holders
+* Live trading across multiple chains
+
+---
+
+## Disclaimer
+
+Always verify contract addresses using official sources.
+Do not trust third-party tokens claiming association with WERC.
