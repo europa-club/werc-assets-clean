@@ -1,22 +1,46 @@
 {
-  "name": "Euro Finance (WERC)",
+  "project": "Euro Finance",
   "symbol": "WERC",
-  "networks": {
-    "BNB Smart Chain": {
-      "contract": "0x1abFa06E7EbE1c647604781EA0495d132714c6E6",
-      "type": "BEP20"
-    },
-    "Ethereum": {
+  "type": "multi-chain",
+  "supply": {
+    "total": 265000000000,
+    "model": "fixed",
+    "mintable": false
+  },
+  "networks": [
+    {
+      "name": "Arbitrum",
+      "chain_id": 42161,
+      "standard": "ERC20",
       "contract": "0x17d805a3f817e0e4E4d46c59d7c155bD907D8333",
-      "type": "ERC20"
+      "primary": true
     },
-    "Arbitrum": {
-      "contract": "0x17d805a3f817e0e4E4d46c59d7c155bD907D8333",
-      "type": "ERC20"
+    {
+      "name": "Ethereum",
+      "chain_id": 1,
+      "standard": "ERC20",
+      "contract": "0x17d805a3f817e0e4E4d46c59d7c155bD907D8333"
     },
-    "TRON": {
-      "contract": "TFgKrD5o3vi9EkxkNTNvPFapBqm6KYxHVN",
-      "type": "TRC20"
+    {
+      "name": "BNB Chain",
+      "chain_id": 56,
+      "standard": "BEP20",
+      "contract": "0x1abFa06E7EbE1c647604781EA0495d132714c6E6"
+    },
+    {
+      "name": "TRON",
+      "chain_id": "TRC20",
+      "standard": "TRC20",
+      "contract": "TFgKrD5o3vi9EkxkNTNvPFapBqm6KYxHVN"
     }
+  ],
+  "security": {
+    "honeypot": false,
+    "blacklist": false,
+    "transfer_restrictions": false
+  },
+  "verification": {
+    "contracts_verified": true,
+    "audit_available": true
   }
 }
